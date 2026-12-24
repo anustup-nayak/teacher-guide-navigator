@@ -4,8 +4,9 @@ These rules apply to every coding agent (Codex, Claude Code or another). `CLAUDE
 imports this file; keep rules here, not in agent-specific copies.
 
 ## Start and finish every session
-1. Read [docs/HANDOFF.md](docs/HANDOFF.md) first: current state, active work, next
-   step and change log. Continue unfinished work recorded there before starting new work.
+1. Read [docs/HANDOFF.md](docs/HANDOFF.md) first, from the top through the two newest
+   *Change log* entries. Older entries are history: search them only when a task needs one.
+   Continue unfinished work recorded there before starting new work.
 2. Claim your task in its *Active work* table (agent, branch, owned files) and create
    the task note in docs/tasks/.
 3. Update your row after each meaningful step, not only at the end: you may run out of
