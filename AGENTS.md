@@ -17,6 +17,12 @@ imports this file; keep rules here, not in agent-specific copies.
 Then read README.md, docs/DESIGN_CONTRACT.md, docs/QA_QC_RELEASE_CHECKLIST.md and
 docs/DEVELOPMENT.md before editing. Files under docs/history/ and docs/tasks/ are dated records, not instructions.
 
+## Skills to load first
+If your tool has them. Skip any that are missing.
+- Any change: `code-desk`. New or repaired source content: `teacher-guide-to-app` (in this repo).
+- Teaching flow and card content: `csf-lesson-design`. Teacher-facing behaviour: `csf-ai-learning-tools`.
+- No general design skill may override the design contract below.
+
 ## Protected design
 - [docs/DESIGN_CONTRACT.md](docs/DESIGN_CONTRACT.md) freezes the look, feel and teaching
   flow: routes, header, browse tabs, lesson anatomy, palette, type, touch sizes and
