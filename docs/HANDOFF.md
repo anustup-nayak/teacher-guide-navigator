@@ -63,6 +63,9 @@ Administrative: tag `v2.1.0` (r70, `9259ec8`) was pushed on 2 Nov 2026. r71 has 
 
 ## Change log
 
+### 2026-12-24 · Claude Code · `claude/setup` (agent setup only)
+- Added `.claude/` settings and a link to the ingestion skill; shortened the opening read of this file in AGENTS.md. No product, content or design change. `npm test` and `npm run check` pass. Details: [task note](tasks/claude-code-setup.md).
+
 ### 2 Nov 2026 — Claude Code: status check and housekeeping
 
 - Status check: live `sw.js` is r71, `main` = `next` = `5b2cb43`, latest Checks and Pages runs green. Local: `npm test` 145/145 (design lock included); `check`, `verify:program`, `verify:content`, `verify:publication`, `verify:site` pass.

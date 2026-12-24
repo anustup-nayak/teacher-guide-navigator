@@ -4,8 +4,9 @@ These rules apply to every coding agent (Codex, Claude Code or another). `CLAUDE
 imports this file; keep rules here, not in agent-specific copies.
 
 ## Start and finish every session
-1. Read [docs/HANDOFF.md](docs/HANDOFF.md) first: current state, active work, next
-   step and change log. Continue unfinished work recorded there before starting new work.
+1. Read [docs/HANDOFF.md](docs/HANDOFF.md) first, from the top through the two newest
+   *Change log* entries. Older entries are history: search them only when a task needs one.
+   Continue unfinished work recorded there before starting new work.
 2. Claim your task in its *Active work* table (agent, branch, owned files) and create
    the task note in docs/tasks/.
 3. Update your row after each meaningful step, not only at the end: you may run out of
@@ -15,6 +16,12 @@ imports this file; keep rules here, not in agent-specific copies.
 
 Then read README.md, docs/DESIGN_CONTRACT.md, docs/QA_QC_RELEASE_CHECKLIST.md and
 docs/DEVELOPMENT.md before editing. Files under docs/history/ and docs/tasks/ are dated records, not instructions.
+
+## Skills to load first
+If your tool has them. Skip any that are missing.
+- Any change: `code-desk`. New or repaired source content: `teacher-guide-to-app` (in this repo).
+- Teaching flow and card content: `csf-lesson-design`. Teacher-facing behaviour: `csf-ai-learning-tools`.
+- No general design skill may override the design contract below.
 
 ## Protected design
 - [docs/DESIGN_CONTRACT.md](docs/DESIGN_CONTRACT.md) freezes the look, feel and teaching
